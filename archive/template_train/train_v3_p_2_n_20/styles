@@ -1,0 +1,9 @@
+{
+    "src_styles": [
+        "positive"
+    ],
+
+    "tgt_styles": [
+        "negative"
+    ]
+}

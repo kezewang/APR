@@ -1,0 +1,32 @@
+{
+    "positive":[
+        "positive"
+    ], 
+    "negative": [
+        "negative"
+    ],
+    "formal": [
+        "formal"
+    ],
+    "informal": [
+        "informal"
+    ],
+    "grammatical": [
+        "grammatical"
+    ],
+    "ungrammatical": [
+        "ungrammatival"
+    ],
+    "Shakespearean": [
+        "Shakespearean"
+    ],
+    "modern": [
+        "modern"
+    ],
+    "symbolic": [
+        "symbolic"
+    ],
+    "English": [
+        "English"
+    ]
+}

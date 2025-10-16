@@ -1,0 +1,9 @@
+{
+    "src_styles": [
+        "Shakespearean"
+    ],
+
+    "tgt_styles": [
+        "modern"
+    ]
+}
